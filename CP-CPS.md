@@ -955,7 +955,7 @@ No stipulation.
 
 ### 6.5.1 Specific computer security technical requirements
 
-ISRG PKI infrastructure and systems are appropriately secured in order to protect CA software and data from unauthorized access or modification. Access to systems is secured via multi-factor authentication whenever possible. Security updates are applied in a timely fashion. Vulnerability scans are run regularly.
+ISRG PKI infrastructure and systems are appropriately secured in order to protect CA software and data from unauthorized access or modification. Access to systems is secured via multi-factor authentication whenever possible and on every account that can directly cause issuance. Security updates are applied in a timely fashion. Vulnerability scans are run regularly.
 
 ### 6.5.2 Computer security rating
 
