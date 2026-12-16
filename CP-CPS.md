@@ -1020,8 +1020,8 @@ All ISRG Certificates are issued in accordance with one of the following Certifi
 |     `extensions`               | |
 |         `basicConstraints`     | Critical, with `cA` set to true |
 |         `keyUsage`             | Critical, with only the `keyCertSign` (5) and `cRLSign` (6) bits set |
-|         `subjectKeyIdentifier` | Contains a truncated hash of the `subjectPublicKey`, per Section 2(1) of RFC 7093 |
-|         Any other extension    | Not present |
+|         `subjectKeyIdentifier` | Contains a truncated hash of the `subjectPublicKey`, per Section 2(1) of RFC 7093 |
+|         Any other extension    | Not present |
 | `signatureAlgorithm`           | Byte-for-byte identical to the `tbsCertificate.signature` |
 | `signatureValue`               | A signature appropriate to the `signatureAlgorithm` field |
 
@@ -1040,15 +1040,15 @@ All ISRG Certificates are issued in accordance with one of the following Certifi
 |     `issuerUniqueID`                 | Not present |
 |     `subjectUniqueID`                | Not present |
 |     `extensions`                     | |
-|         `authorityInformationAccess` | Contains the HTTP URI of the Issuing CA's Certificate |
-|         `authorityKeyIdentifier`     | Contains a `keyIdentifier` byte-for-byte identical to the `subjectKeyIdentifier` of the Issuing CA |
-|         `basicConstraints`           | Critical, with `cA` set to true and `pathLenConstraint` identical to the existing CA Certificate |
-|         `certificatePolicies`        | Contains only the Baseline Requirements Domain Validated Reserved Policy Identifier (OID 2.23.140.1.2.1) |
-|         `crlDistributionPoints`      | Contains the HTTP URI of a CRL issued by the Issuing CA whose scope includes this certificate |
-|         `extKeyUsage`                | Contains only `id-kp-serverAuth` (OID 1.3.6.1.5.5.7.3.1) |
-|         `keyUsage`                   | Critical, with only the `keyCertSign` (5) and `cRLSign` (6) bits set |
-|         `subjectKeyIdentifier`       | Byte-for-byte identical to the `subjectKeyIdentifier` of the existing CA Certificate |
-|         Any other extension          | Not present |
+|         `authorityInformationAccess` | Contains the HTTP URI of the Issuing CA's Certificate |
+|         `authorityKeyIdentifier`     | Contains a `keyIdentifier` byte-for-byte identical to the `subjectKeyIdentifier` of the Issuing CA |
+|         `basicConstraints`           | Critical, with `cA` set to true and `pathLenConstraint` identical to the existing CA Certificate |
+|         `certificatePolicies`        | Contains only the Baseline Requirements Domain Validated Reserved Policy Identifier (OID 2.23.140.1.2.1) |
+|         `crlDistributionPoints`      | Contains the HTTP URI of a CRL issued by the Issuing CA whose scope includes this certificate |
+|         `extKeyUsage`                | Contains only `id-kp-serverAuth` (OID 1.3.6.1.5.5.7.3.1) |
+|         `keyUsage`                   | Critical, with only the `keyCertSign` (5) and `cRLSign` (6) bits set |
+|         `subjectKeyIdentifier`       | Byte-for-byte identical to the `subjectKeyIdentifier` of the existing CA Certificate |
+|         Any other extension          | Not present |
 | `signatureAlgorithm`                 | Byte-for-byte identical to the `tbsCertificate.signature` |
 | `signatureValue`                     | A signature appropriate to the `signatureAlgorithm` field |
 
@@ -1067,15 +1067,15 @@ All ISRG Certificates are issued in accordance with one of the following Certifi
 |     `issuerUniqueID`                 | Not present |
 |     `subjectUniqueID`                | Not present |
 |     `extensions`                     | |
-|         `authorityInformationAccess` | Contains the HTTP URI of the Issuing CA's Certificate |
-|         `authorityKeyIdentifier`     | Contains a `keyIdentifier` byte-for-byte identical to the `subjectKeyIdentifier` of the Issuing CA |
-|         `basicConstraints`           | Critical, with `cA` set to true and `pathLenConstraint` set to 0 |
-|         `certificatePolicies`        | Contains only the Baseline Requirements Domain Validated Reserved Policy Identifier (OID 2.23.140.1.2.1) |
-|         `crlDistributionPoints`      | Contains the HTTP URI of a CRL issued by the Issuing CA whose scope includes this certificate |
-|         `extKeyUsage`                | Contains only `id-kp-serverAuth` (OID 1.3.6.1.5.5.7.3.1) |
-|         `keyUsage`                   | Critical, with only the `keyCertSign` (5), `cRLSign` (6), and optionally `digitalSignature` (0) bits set |
-|         `subjectKeyIdentifier`       | Contains a truncated hash of the `subjectPublicKey`, per Section 2(1) of RFC 7093 |
-|         Any other extension          | Not present |
+|         `authorityInformationAccess` | Contains the HTTP URI of the Issuing CA's Certificate |
+|         `authorityKeyIdentifier`     | Contains a `keyIdentifier` byte-for-byte identical to the `subjectKeyIdentifier` of the Issuing CA |
+|         `basicConstraints`           | Critical, with `cA` set to true and `pathLenConstraint` set to 0 |
+|         `certificatePolicies`        | Contains only the Baseline Requirements Domain Validated Reserved Policy Identifier (OID 2.23.140.1.2.1) |
+|         `crlDistributionPoints`      | Contains the HTTP URI of a CRL issued by the Issuing CA whose scope includes this certificate |
+|         `extKeyUsage`                | Contains only `id-kp-serverAuth` (OID 1.3.6.1.5.5.7.3.1) |
+|         `keyUsage`                   | Critical, with only the `keyCertSign` (5), `cRLSign` (6), and optionally `digitalSignature` (0) bits set |
+|         `subjectKeyIdentifier`       | Contains a truncated hash of the `subjectPublicKey`, per Section 2(1) of RFC 7093 |
+|         Any other extension          | Not present |
 | `signatureAlgorithm`                 | Byte-for-byte identical to the `tbsCertificate.signature` |
 | `signatureValue`                     | A signature appropriate to the `signatureAlgorithm` field |
 
@@ -1094,17 +1094,17 @@ All ISRG Certificates are issued in accordance with one of the following Certifi
 |     `issuerUniqueID`                     | Not present |
 |     `subjectUniqueID`                    | Not present |
 |     `extensions`                         | |
-|         `authorityInformationAccess`     | Contains the HTTP URI of the Issuing CA's Certificate |
-|         `authorityKeyIdentifier`         | Contains a `keyIdentifier` byte-for-byte identical to the `subjectKeyIdentifier` of the Issuing CA |
-|         `basicConstraints`               | Critical, with `cA` set to false |
+|         `authorityInformationAccess`     | Contains the HTTP URI of the Issuing CA's Certificate |
+|         `authorityKeyIdentifier`         | Contains a `keyIdentifier` byte-for-byte identical to the `subjectKeyIdentifier` of the Issuing CA |
+|         `basicConstraints`               | Critical, with `cA` set to false |
 |         `certificatePolicies`            | Contains only the Baseline Requirements Domain Validated Reserved Policy Identifier (OID 2.23.140.1.2.1) |
-|         `crlDistributionPoints`          | Contains the HTTP URI of a CRL issued by the Issuing CA whose scope includes this certificate |
-|         `extKeyUsage`                    | Contains only `id-kp-serverAuth` (OID 1.3.6.1.5.5.7.3.1) |
-|         `keyUsage`                       | Critical, with only the `digitalSignature` (0) bit (and optionally the `keyEncipherment` (2) bit, for RSA keys) set |
-|         `SignedCertificateTimestampList` | Contains at least two SCTs from logs run by different operators |
-|         `subjectAltName`                 | A sequence of 1 to 100 names of type `dNSName` or `ipAddress` (critical if CN omitted) |
-|         `subjectKeyIdentifier`           | Optionally contains a truncated hash of the `subjectPublicKey`, per Section 2(1) of RFC 7093 |
-|         Any other extension              | Not present |
+|         `crlDistributionPoints`          | Contains the HTTP URI of a CRL issued by the Issuing CA whose scope includes this certificate |
+|         `extKeyUsage`                    | Contains only `id-kp-serverAuth` (OID 1.3.6.1.5.5.7.3.1) |
+|         `keyUsage`                       | Critical, with only the `digitalSignature` (0) bit (and optionally the `keyEncipherment` (2) bit, for RSA keys) set |
+|         `SignedCertificateTimestampList` | Contains at least two SCTs from logs run by different operators |
+|         `subjectAltName`                 | A sequence of 1 to 100 names of type `dNSName` or `ipAddress` (critical if CN omitted) |
+|         `subjectKeyIdentifier`           | Optionally contains a truncated hash of the `subjectPublicKey`, per Section 2(1) of RFC 7093 |
+|         Any other extension              | Not present |
 | `signatureAlgorithm`                     | Byte-for-byte identical to the `tbsCertificate.signature` |
 | `signatureValue`                         | A signature appropriate to the `signatureAlgorithm` field |
 
@@ -1174,10 +1174,10 @@ ISRG CRLs whose scope includes CA Certificates are full and complete CRLs.
 |         `serialNumber`                 | Byte-for-byte identical to the `serialNumber` of the revoked Certificate |
 |         `revocationDate`               | The date and time at which ISRG recorded the Certificate as revoked, no later than `thisUpdate` |
 |         `crlEntryExtensions`           | |
-|              `reasonCode`              | Contains the most appropriate revocation reason code from among 1, 4, 5, or 9 |
-|              Any other extension       | Not present |
+|             `reasonCode`               | Contains the most appropriate revocation reason code from among 1, 4, 5, or 9 |
+|             Any other extension        | Not present |
 |     `extensions`                       | |
-|         `authorityKeyIdentifier`       | Contains a `keyIdentifier` byte-for-byte identical to the `subjectKeyIdentifier` of the Issuing CA |
+|         `authorityKeyIdentifier`       | Contains a `keyIdentifier` byte-for-byte identical to the `subjectKeyIdentifier` of the Issuing CA |
 |         `CRLNumber`                    | Contains a strictly-increasing positive integer less than 2^159 |
 |         `issuingDistributionPoint`     | Critical, with only `onlyContainsCACerts` set to true |
 |         Any other extension            | Not present |
@@ -1200,10 +1200,10 @@ ISRG CRLs whose scope includes Subscriber Certificates are partitioned CRLs.
 |         `serialNumber`                 | Byte-for-byte identical to the `serialNumber` of the revoked Certificate |
 |         `revocationDate`               | The date and time at which ISRG recorded the Certificate as revoked, no later than `thisUpdate` |
 |         `crlEntryExtensions`           | Present if and only if there is at least one CRL entry extension |
-|              `reasonCode`              | Contains the most appropriate revocation reason code from among 1, 4, 5, or 9, or not present if the revocation reason is unspecified (0) |
-|              Any other extension       | Not present |
+|             `reasonCode`               | Contains the most appropriate revocation reason code from among 1, 4, 5, or 9, or not present if the revocation reason is unspecified (0) |
+|             Any other extension        | Not present |
 |     `extensions`                       | |
-|         `authorityKeyIdentifier`       | Contains a `keyIdentifier` byte-for-byte identical to the `subjectKeyIdentifier` of the Issuing CA |
+|         `authorityKeyIdentifier`       | Contains a `keyIdentifier` byte-for-byte identical to the `subjectKeyIdentifier` of the Issuing CA |
 |         `CRLNumber`                    | Contains a strictly-increasing positive integer less than 2^159 |
 |         `issuingDistributionPoint`     | Critical, with only `onlyContainsUserCerts` set to true, and contains an HTTP URI byte-for-byte identical to that contained in the `crlDistributionPoints` extension of each Certificate in the CRL's scope |
 |         Any other extension            | Not present |
