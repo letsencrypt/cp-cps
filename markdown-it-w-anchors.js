@@ -96,8 +96,16 @@ readFile(options.file, 'utf8', function (err, input) {
 
   md.use(require('markdown-it-anchor'));
 
+  // Escape the figure spaces (U+2007) that indent Profiles table cells so they
+  // don't get trimmed.
+  input = input.replace(/^\|( *)(\u2007[\u2007 ]*)/gm, function (_, pad, run) {
+    return '|' + pad + run.replace(/\u2007/g, '&#x2007;');
+  });
+
   try {
     output = md.render(input);
+    // Keep figure spaces escaped in the output HTML.
+    output = output.replace(/\u2007/g, '&#8199;');
 
   } catch (e) {
     console.error(
