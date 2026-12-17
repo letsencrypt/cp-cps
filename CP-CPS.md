@@ -1132,7 +1132,7 @@ When used in the context of a signature, fields of type `AlgorithmIdentifier` of
 
 ### 7.1.4 Name forms
 
-ISRG does not issue Subscriber (Server) certificates containing the subject:organizationName, subject:givenName, subject:surname, subject:streetAddress, subject:localityName, subject:stateOrProvinceName, subject:postalCode, subject:countryName, or subject:organizationalUnitName fields. The subject:organizationName and subject:countryName fields may be present in our Root CA, Cross-Certified Subordinate CA, and TLS Subordinate CA certificates.
+ISRG does not issue Subscriber (Server) Certificates containing the subject:organizationName, subject:givenName, subject:surname, subject:streetAddress, subject:localityName, subject:stateOrProvinceName, subject:postalCode, subject:countryName, or subject:organizationalUnitName fields. The subject:organizationName and subject:countryName fields may be present in our Root CA, Cross-Certified Subordinate CA, and TLS Subordinate CA Certificates.
 
 ### 7.1.5 Name constraints
 
