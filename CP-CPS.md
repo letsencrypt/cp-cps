@@ -895,7 +895,7 @@ ISRG does not escrow CA Private Keys and does not provide such a service for Sub
 
 ### 6.2.4 Private key backup
 
-ISRG CA Private Keys are backed up both on-site and off-site, in multiple geographic locations, under multi-person control.
+ISRG Root CA Private Keys are backed up both on-site and off-site, in multiple geographic locations, under multi-person control.
 
 ### 6.2.5 Private key archival
 
